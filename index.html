@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dear Kajal – A Little Sorry From My Heart ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+<div id="loader"><span class="beat">💗</span><p>Wrapping something special…</p></div>
+<div id="fx" aria-hidden="true"></div>
+
+<!-- 1. WELCOME -->
+<section id="welcome">
+  <h1>Hey Kajal! 💗</h1>
+  <p class="hand">Someone has something special to tell you...</p>
+  <button id="gift" class="gift" aria-label="Open the gift"><span class="lid">🎀</span><span class="box">🎁</span></button>
+  <p class="tiny" id="giftHint">Tap the gift</p>
+  <button id="openSurprise" class="btn hidden">Open Your Surprise</button>
+</section>
+
+<div id="site" class="hidden">
+<div id="progress"></div>
+<nav id="nav">
+  <b class="logo">Kajal 💗</b>
+  <button id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+  <ul id="menu">
+    <li><a href="#apology">Sorry</a></li><li><a href="#memories">Memories</a></li>
+    <li><a href="#special">You</a></li><li><a href="#game">Game</a></li>
+    <li><a href="#hug">Hug</a></li><li><a href="#forgive">Forgive</a></li>
+  </ul>
+</nav>
+
+<header id="apology" class="sec">
+  <h2 class="big">I'm Sorry, Kajal 🥺</h2>
+  <div class="glass reveal"><p>I made a mistake and I genuinely want to say sorry. I know I may have hurt you, and that was never what I wanted. You're my sister, and you mean so much to me. I don't want a small mistake to affect our beautiful bond.</p></div>
+  <button id="readHeart" class="btn">Read My Heart 💌</button>
+  <div id="envelope" class="hidden"><div class="flap"></div><div class="letter"><p id="letterText" class="hand"></p></div></div>
+</header>
+
+<section id="memories" class="sec">
+  <h2>Our Special Memories 📸</h2>
+  <p class="sub">Tap a photo to see it bigger.</p>
+  <div class="polaroids" id="polaroids"></div>
+</section>
+
+<section id="special" class="sec">
+  <h2>Why You Are Special ✨</h2>
+  <p class="sub">Tap each card.</p>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section id="game" class="sec">
+  <h2>How Well Do You Know Your Brother? 😂</h2>
+  <div class="glass quiz" id="quiz"></div>
+</section>
+
+<section id="hug" class="sec">
+  <h2>If I were near you right now, I would give you the biggest hug! 🫂</h2>
+  <div class="stage" id="stage"><span id="h1">🧸</span><span id="h2">🐻</span></div>
+  <button id="hugBtn" class="btn">Send a Hug 🤗</button>
+  <p id="hugMsg" class="hand big2"></p>
+</section>
+
+<section id="forgive" class="sec">
+  <h2>One Last Question, Kajal...</h2>
+  <p class="hand big2">Can you forgive your silly brother? 🥺</p>
+  <div class="row">
+    <button class="btn" data-a="yes">Yes, I Forgive You ❤️</button>
+    <button class="btn alt" data-a="time">I Need Some Time 🥺</button>
+    <button class="btn alt" data-a="hug">Come Here, You Silly Brother! 😂</button>
+  </div>
+  <p id="answer" class="glass hand big2 hidden"></p>
+</section>
+
+<section id="final" class="sec">
+  <h2>One Last Little Surprise For You...</h2>
+  <button id="heartGift" class="heartgift" aria-label="Open the heart gift">💝</button>
+  <div id="finalNote" class="glass hand hidden">Dear Kajal,<br>No matter how many times we argue,<br>you will always be my favourite sister.<br>I may not always express it properly,<br>but I love you more than words can explain.<br><br><b>I'm genuinely sorry.<br>Forever your brother. ❤️</b></div>
+</section>
+
+<footer>
+  <p class="hand big2">Made with endless love for Kajal ❤️</p>
+  <p>Some bonds are too special to be broken.</p><p>Forever your brother.</p>
+</footer>
+
+<div id="music">
+  <button id="playBtn" aria-label="Play or pause music"><span id="note">🎵</span></button>
+  <button id="muteBtn" aria-label="Mute or unmute">🔊</button>
+</div>
+<button id="toTop" aria-label="Back to top">↑</button>
+</div>
+
+<div id="toast" role="status"></div>
+<div id="lightbox" class="hidden"><figure><img id="lbImg" alt=""><figcaption id="lbCap" class="hand"></figcaption></figure></div>
+<div id="celebrate" class="hidden"><div class="glass"><h2>YAYYY! Thank You, Kajal! ❤️</h2><p class="hand big2">I promise to always value our bond.</p><button class="btn" id="closeCel">Close</button></div></div>
+<audio id="bgm" src="assets/music/music.mp3" loop preload="none"></audio>
+<script src="js/script.js"></script>
+</body>
+</html>
